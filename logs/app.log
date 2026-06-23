@@ -1,0 +1,61 @@
+2026-06-19 11:39:53,609 | INFO | Dataset loaded with shape: (1025, 14)
+2026-06-19 11:39:53,627 | INFO | Train shape: (869, 13), Test shape: (156, 13)
+2026-06-19 11:39:55,451 | INFO | Model training completed
+2026-06-19 11:39:55,775 | INFO | Train Accuracy: 0.9010 | Recall: 0.9431 | F1: 0.9059
+2026-06-19 11:39:55,775 | INFO | Test  Accuracy: 0.8141 | Recall: 0.8966 | F1: 0.8432
+2026-06-19 11:39:55,780 | INFO | Train Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.94      0.86      0.90       430
+           1       0.87      0.94      0.91       439
+
+    accuracy                           0.90       869
+   macro avg       0.90      0.90      0.90       869
+weighted avg       0.90      0.90      0.90       869
+
+2026-06-19 11:39:55,788 | INFO | Test Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.84      0.71      0.77        69
+           1       0.80      0.90      0.84        87
+
+    accuracy                           0.81       156
+   macro avg       0.82      0.80      0.81       156
+weighted avg       0.82      0.81      0.81       156
+
+2026-06-19 11:39:56,056 | INFO | Model saved to: C:\Users\HP\Desktop\Heart disease prediction.ML\model_dir\heart_disease_prediction_model.joblib
+2026-06-19 11:39:56,056 | INFO | Training Script Completed
+2026-06-22 15:34:29,048 | INFO | Dataset loaded with shape: (1025, 14)
+2026-06-22 15:34:29,065 | INFO | Train shape: (869, 13), Test shape: (156, 13)
+2026-06-22 15:34:30,537 | INFO | Model training completed
+2026-06-22 15:34:30,879 | INFO | Train Accuracy: 0.9010 | Recall: 0.9431 | F1: 0.9059
+2026-06-22 15:34:30,879 | INFO | Test  Accuracy: 0.8141 | Recall: 0.8966 | F1: 0.8432
+2026-06-22 15:34:30,883 | INFO | Train Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.94      0.86      0.90       430
+           1       0.87      0.94      0.91       439
+
+    accuracy                           0.90       869
+   macro avg       0.90      0.90      0.90       869
+weighted avg       0.90      0.90      0.90       869
+
+2026-06-22 15:34:30,889 | INFO | Test Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.84      0.71      0.77        69
+           1       0.80      0.90      0.84        87
+
+    accuracy                           0.81       156
+   macro avg       0.82      0.80      0.81       156
+weighted avg       0.82      0.81      0.81       156
+
+2026-06-22 15:34:31,164 | INFO | Model saved to: C:\Users\HP\Desktop\Heart disease prediction.ML\model_dir\heart_disease_prediction_model.joblib
+2026-06-22 15:34:31,165 | INFO | Training Script Completed
+2026-06-22 16:20:49,774 | INFO | Model loaded successfully.
+2026-06-22 19:24:16,822 | INFO | Model loaded successfully.
+2026-06-22 22:37:08,508 | INFO | Model loaded successfully.
+2026-06-22 22:37:40,495 | INFO | Model provided a prediction: 1, probability: 0.7707069379689151
+2026-06-22 22:50:47,324 | INFO | Model provided a prediction: 1, probability: 0.7660285482308699
+2026-06-22 22:51:11,019 | INFO | Model provided a prediction: 0, probability: 0.4768222912239715
+2026-06-22 22:54:06,414 | INFO | Model provided a prediction: 1, probability: 0.7447598237730854
